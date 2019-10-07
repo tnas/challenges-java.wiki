@@ -1,8 +1,10 @@
 Uma torre de 2 de altura H é uma expressão matemática da forma
 
-222 ::: 2
+![](https://github.com/tnas/challenges-java/blob/master/wiki/images/torre2-desc.png)
 
-com o número dois aparecendo exatamente H vezes. O valor de uma torre de 2 é o valor da expressão correspondente. Por exemplo, o valor da torre de 2 de altura 1 é 2, o valor da torre de 2 de altura 2 é 2^2 = 4 e o valor da torre de 2 de altura 4 é 2^2^2^2 = 65536:
+com o número dois aparecendo exatamente H vezes. O valor de uma torre de 2 é o valor da expressão correspondente. Por exemplo, o valor da torre de 2 de altura 1 é 2, o valor da torre de 2 de altura 2 é 2^2 = 4 e o valor da torre de 2 de altura 4 é 
+
+![](https://github.com/tnas/challenges-java/blob/master/wiki/images/torre2-instance.png)
 
 O valor da torre de 2 de altura 5 é, portanto, 2^65536 e não há espaço suficiente nesta página para apresentar o valor total.
 
