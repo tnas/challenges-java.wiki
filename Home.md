@@ -8,4 +8,5 @@
 6. [Ring Camarada](https://github.com/tnas/challenges-java/wiki/Ring-Camarada)
 7. [Teleférico](https://github.com/tnas/challenges-java/wiki/Telef%C3%A9rico)
 8. [Competição](https://github.com/tnas/challenges-java/wiki/Competi%C3%A7%C3%A3o)
+9. [Aritmética com Morse](https://github.com/tnas/challenges-java/wiki/Aritm%C3%A9tica-com-Morse)
 
