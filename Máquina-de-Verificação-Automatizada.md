@@ -4,7 +4,7 @@ Cada ponto de conexão de um conector pode ser um plugue ou uma tomada. Dizemos 
 
 A figura abaixo mostra exemplos de dois conectores compatíveis e dois conectores que não são compatíveis.
 
-![](https://github.com/tnas/challenges-java/blob/master/wiki-images/automated-machine-problem.png)
+![](https://github.com/tnas/challenges-java/blob/master/wiki/images/automated-machine-problem.png)
 
 ICPC está introduzindo uma Máquina de Verificação Automatizada (ACM) de última geração, com um verificador óptico, que verificará se os dois conectores empacotados para um cliente são de fato compatíveis. O hardware complexo e dispendioso do ACM está pronto, mas eles precisam de sua ajuda para concluir o software. Dadas as descrições de um par de conectores, sua tarefa é determinar se os conectores são compatíveis.
 
@@ -14,4 +14,4 @@ A primeira linha contém cinco inteiros Xi (0 ≤ Xi ≤ 1 para i = 1,2, ..., 5)
 ### Saída
 Retorne uma String representando se os conectores são compatíveis ou não. Se forem compatíveis, retorne a letra maiúscula “Y”; caso contrário, retorne a letra maiúscula “N”.
 
-![](https://github.com/tnas/challenges-java/blob/master/wiki-images/automated-machine-sample.png)
+![](https://github.com/tnas/challenges-java/blob/master/wiki/images/automated-machine-sample.png)
