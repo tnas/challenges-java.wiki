@@ -15,3 +15,4 @@ A entrada consiste em uma única linha que contém um número inteiro H represen
 
 Retorne um número inteiro representando o restante da divisão do valor da torre de 2 de altura H por 3.
 
+[](https://github.com/tnas/challenges-java/blob/master/wiki/images/torre2-samples.png)
