@@ -19,4 +19,4 @@ problema é indicado pelo número 1, o segundo pelo número 2, o N-ésimo por N 
 
 O programa deve retornar um número inteiro representando o número mínimo de trocas de uso do computador.
 
-![](https://github.com/tnas/poo/blob/master/resources/return-king-samples.png)
+![](https://github.com/tnas/challenges-java/blob/master/wiki/images/competicao-samples.png)
