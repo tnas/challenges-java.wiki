@@ -14,6 +14,8 @@ A primeira linha contém três números inteiros N (1 <= N <= 10^9), A (1 <= A <
 resolver. A linha a seguir contém B inteiros únicos, indicando os problemas que Bob pode resolver. O primeiro
 problema é indicado pelo número 1, o segundo pelo número 2, o N-ésimo por N e assim por diante.
 
+
 **Saída**
 
 O programa deve retornar um número inteiro representando o número mínimo de trocas de uso do computador.
+
