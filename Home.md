@@ -9,4 +9,5 @@
 7. [Teleférico](https://github.com/tnas/challenges-java/wiki/Telef%C3%A9rico)
 8. [Competição](https://github.com/tnas/challenges-java/wiki/Competi%C3%A7%C3%A3o)
 9. [Aritmética com Morse](https://github.com/tnas/challenges-java/wiki/Aritm%C3%A9tica-com-Morse)
+10. [Torres de 2](https://github.com/tnas/challenges-java/wiki/Torres-de-2)
 
