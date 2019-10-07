@@ -23,3 +23,4 @@ A primeira linha contém um número inteiro N (1 <= N <= 4) representando o núm
 
 Retorne um número inteiro representando o valor da expressão Morse.
 
+![](https://github.com/tnas/challenges-java/blob/master/wiki/images/morse-samples.png)
